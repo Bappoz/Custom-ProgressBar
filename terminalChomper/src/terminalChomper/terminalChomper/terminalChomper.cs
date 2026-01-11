@@ -5,11 +5,12 @@ using System.Text;
 //Bibliotecas para gerenciar atrasos e evitar travamentos do programa
 using System.Threading;
 using System.Threading.Tasks;
+using TerminalChomper.Core;
 
 
 namespace TerminalChomper
 {
-    public class EaterProgressBar : IDisposable
+    public class EaterProgressBar : IProgressBar
     {
         // Váriaveis Internas
         private readonly int _width; // Quantidade de caracteres da barra
