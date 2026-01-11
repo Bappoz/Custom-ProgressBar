@@ -25,7 +25,7 @@ dotnet add package TerminalChomper
 ### Via referência de projeto
 
 ```bash
-dotnet add reference path/to/terminalChomper.csproj
+dotnet add reference {path/to/terminalChomper.csproj}
 ```
 
 ## 📖 Uso Rápido
@@ -59,22 +59,8 @@ await runTask;
 
 **Tipos de barras disponíveis:**
 
-| Classe                     | Descrição                | Exemplo                   |
-| -------------------------- | ------------------------ | ------------------------- | ---------- | ------- |
-| `BlockProgressBar`         | Blocos sólidos clássicos | `[████████░░░░░░░] 55%`   |
-| `GradientProgressBar`      | Gradiente de caracteres  | `[████▓▓▒▒░░░░░░░] 55%`   |
-| `WaveProgressBar`          | Onda animada             | `[≋≋≋≋≋≈≈≈~~~~] 55%`      |
-| `ArrowProgressBar`         | Setas animadas           | `[>>>>>>>>------] 55%`    |
-| `SnakeProgressBar`         | Cobra deslizando         | `[═══════●═══════] 55%`   |
-| `MatrixProgressBar`        | Estilo Matrix/Hacker     | `[01001101010101] 55%`    |
-| `PulseProgressBar`         | Corações pulsando        | `[♥‿♥‿♥‿♥‿♥‿♥    ] 55%`   |
-| `VerticalBlockProgressBar` | Blocos verticais         | `[▁▃▄▅▆▇█████▁▁▁] 55%`    |
-| `EmojiProgressBar`         | Com emojis               | `🚀▓▓▓▓▓▓▓░░░░░🌟 55%`    |
-| `RetroProgressBar`         | Estilo retro com borda   | Box estilizado            |
-| `CircularProgressBar`      | Círculo preenchendo      | `◐ 55% Loading...`        |
-| `EaterProgressBar`         | Pac-Man style            | `▒▒▒▒▒▒ᗧ•••••••• 55%`     |
-| `DetailedProgressBar`      | Com estatísticas         | `[████░░░░] 55%           | ETA: 00:02 | 55/100` |
-| `MultiProgressBar`         | Múltiplas tarefas        | Várias barras simultâneas |
+`Block` | `Gradient` | `Wave` | `Arrow` | `Snake` | `Matrix` | `Pulse` | `VerticalBlock` | `Emoji` | `Retro` | `Circular` | `Eater` | `Detailed` | `Multi` 
+
 
 ### ⏳ Spinners
 
