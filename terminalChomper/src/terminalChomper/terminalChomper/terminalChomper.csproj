@@ -4,6 +4,27 @@
     <TargetFramework>net9.0</TargetFramework>
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
+    
+    <!-- NuGet Package Properties -->
+    <PackageId>TerminalChomper</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Your Name</Authors>
+    <Description>A fun and modular terminal customization library for C# with animated progress bars, spinners, text effects, ASCII art, tables, menus and more!</Description>
+    <PackageTags>terminal;console;progress-bar;spinner;cli;tui;ansi;ascii-art</PackageTags>
+    <PackageProjectUrl>https://github.com/Bappoz/Custom-ProgressBar</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/Bappoz/Custom-ProgressBar</RepositoryUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    
+    <!-- Disable XML documentation warnings -->
+    <NoWarn>$(NoWarn);CS1591;CS1570</NoWarn>
+    
+    <!-- Enable embedding source files for debugging -->
+    <EmbedAllSources>true</EmbedAllSources>
   </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="..\..\..\..\..\README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
 
 </Project>
